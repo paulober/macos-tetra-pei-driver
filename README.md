@@ -1,19 +1,52 @@
-## macOS TETRA PEI Driver for Motorola Solutions Devices
+## **macOS TETRA PEI Driver**
 
-> This software is not related to Motorola Solutions, Inc. or any of its affiliates.
+> **Disclaimer:** This project is not affiliated with, endorsed, or supported by Motorola Solutions, Inc. or any of its subsidiaries.
 
-This repository contains a driver for macOS that enables communication with Motorola TETRA PEI (Peripheral Equipment Interface) devices as serial ports. It allows users to connect and interact with TETRA PEI devices via serial port (like on Linux) through their macOS systems.
+This project provides a macOS driver that exposes Motorola TETRA PEI (Peripheral Equipment Interface) devices as serial ports.
+It enables communication with TETRA devices similarly to how Linux handles `/dev/tty*` PEI interfaces.
 
-### Supported Devices
+### **Supported Devices**
 
-Currently only one device is supported but I plan to expand support in the future:
+Currently supported:
 
-- Motorola Solutions ADVISOR™ TPG2200 TETRA-PAGER
+* **Motorola Solutions ADVISOR™ TPG2200 TETRA Pager**
 
-### Requirements
+More devices are planned for future releases.
 
-- macOS 26.1
+### **Requirements**
 
-### Current status
+* macOS **26.1** or later
+* Apple-approved entitlements (currently pending; see status below)
 
-- Waiting for Apple to approve the entitlements for my provisioning profile so I can distribute and test the driver outside of my own machines.
+### **Status**
+
+I am currently waiting for Apple to approve the required driver entitlements for code signing and distribution.
+Until approval is granted, the driver can only be tested on my own development machines.
+
+### **Installation**
+
+*(Will be updated once Apple approves the entitlement)*
+
+* Download the signed driver package
+* Install via macOS System Settings → Privacy & Security
+
+### **Usage**
+
+Once installed, the driver provides a virtual serial port, e.g.:
+
+```
+/dev/cu.tpg2200...
+```
+
+You can interact with the device via any serial tool (e.g. `screen`, `minicom`, custom applications [recommended]).
+
+### **Roadmap**
+
+* Expand support for additional Motorola TETRA PEI devices
+* Add a user-space library for easier PEI protocol interaction
+* Write documentation for PEI command usage
+* Provide sample code in Swift / Objective-C for macOS applications
+
+### **License**
+
+MPL-2.0

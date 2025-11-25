@@ -16,21 +16,14 @@ class MotorolaTPG2200: public IOUserUSBSerial
 {
 public:
     virtual bool init() override;
-    
     virtual void free() override;
-    
+
     virtual kern_return_t Start(IOService * provider) override;
-    //virtual kern_return_t Stop(IOService * provider) override;
+    virtual kern_return_t Stop(IOService * provider) override;
 
     // Lifecycle hooks to bring hardware online/offline
     virtual kern_return_t HwActivate() override;
     virtual kern_return_t HwDeactivate() override;
-
-private:
-    // USB objects (forward-declared types are fine here)
-    class IOUSBHostInterface* mInterface = nullptr;
-    class IOUSBHostPipe*      mBulkIn    = nullptr;
-    class IOUSBHostPipe*      mBulkOut   = nullptr;
 };
 
 #endif /* MotorolaTPG2200_h */

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>IOKitPersonalities</key>
+	<dict>
+		<key>Motorola TETRA PEI TPG2200</key>
+		<dict>
+			<key>IOMatchCategory</key>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+			<key>IOProviderClass</key>
+			<string>IOUSBHostInterface</string>
+			<key>IOProviderMergeProperties</key>
+			<dict>
+				<key>IOTTYBaseName</key>
+				<string>tpg2200</string>
+			</dict>
+			<key>IOResourceMatch</key>
+			<string>IOKit</string>
+			<key>IOUserClass</key>
+			<string>MotorolaTPG2200</string>
+			<key>IOUserServerClass</key>
+			<string>IOUserServer</string>
+			<key>IOUserServerName</key>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+			<key>ProductID</key>
+			<integer>36886</integer>
+			<key>VendorID</key>
+			<integer>3245</integer>
+			<key>bInterfaceClass</key>
+			<integer>255</integer>
+			<key>bInterfaceProtocol</key>
+			<integer>0</integer>
+			<key>bInterfaceSubClass</key>
+			<integer>0</integer>
+		</dict>
+	</dict>
+</dict>
+</plist>

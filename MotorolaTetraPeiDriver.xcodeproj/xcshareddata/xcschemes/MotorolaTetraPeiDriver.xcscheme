@@ -16,9 +16,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "B1BC203A2ED077F9002E3ECD"
-               BuildableName = "dev.paulober.MotorolaTGP2200.dext"
-               BlueprintName = "MotorolaTPG2200"
-               ReferencedContainer = "container:MotorolaTPG2200.xcodeproj">
+               BuildableName = "dev.paulober.MotorolaTetraPeiDriver.dext"
+               BlueprintName = "MotorolaTetraPeiDriver"
+               ReferencedContainer = "container:MotorolaTetraPeiDriver.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -51,9 +51,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "B1BC203A2ED077F9002E3ECD"
-            BuildableName = "dev.paulober.MotorolaTGP2200.dext"
-            BlueprintName = "MotorolaTPG2200"
-            ReferencedContainer = "container:MotorolaTPG2200.xcodeproj">
+            BuildableName = "dev.paulober.MotorolaTetraPeiDriver.dext"
+            BlueprintName = "MotorolaTetraPeiDriver"
+            ReferencedContainer = "container:MotorolaTetraPeiDriver.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
    </ProfileAction>

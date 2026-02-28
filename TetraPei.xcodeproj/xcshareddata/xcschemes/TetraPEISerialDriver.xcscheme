@@ -15,10 +15,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "B1BC203A2ED077F9002E3ECD"
-               BuildableName = "dev.paulober.MotorolaTetraPeiDriver.dext"
-               BlueprintName = "MotorolaTetraPeiDriver"
-               ReferencedContainer = "container:MotorolaTetraPeiDriver.xcodeproj">
+               BlueprintIdentifier = "B18230A02F51CD1A004C3B3C"
+               BuildableName = "dev.paulober.TetraPEISerialDriver.dext"
+               BlueprintName = "TetraPEISerialDriver"
+               ReferencedContainer = "container:TetraPei.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -50,10 +50,10 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "B1BC203A2ED077F9002E3ECD"
-            BuildableName = "dev.paulober.MotorolaTetraPeiDriver.dext"
-            BlueprintName = "MotorolaTetraPeiDriver"
-            ReferencedContainer = "container:MotorolaTetraPeiDriver.xcodeproj">
+            BlueprintIdentifier = "B18230A02F51CD1A004C3B3C"
+            BuildableName = "dev.paulober.TetraPEISerialDriver.dext"
+            BlueprintName = "TetraPEISerialDriver"
+            ReferencedContainer = "container:TetraPei.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
    </ProfileAction>

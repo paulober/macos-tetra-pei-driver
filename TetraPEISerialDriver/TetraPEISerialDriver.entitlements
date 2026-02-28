@@ -9,14 +9,6 @@
 	<key>com.apple.developer.driverkit.transport.usb</key>
 	<array>
 		<dict>
-			<key>bInterfaceClass</key>
-			<integer>255</integer>
-			<key>bInterfaceProtocol</key>
-			<integer>0</integer>
-			<key>bInterfaceSubClass</key>
-			<integer>0</integer>
-			<key>idProduct</key>
-			<integer>36886</integer>
 			<key>idVendor</key>
 			<integer>3245</integer>
 		</dict>

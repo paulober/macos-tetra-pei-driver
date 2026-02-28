@@ -1,17 +1,34 @@
-//
-//  AppDelegate.swift
-//  MotorolaTPG2200
-//
-//  Created by Paul Oberosler on 22.11.25.
-//
+/*
+ * Copyright 2026 Paul Oberosler
+
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+
+ *    http://www.apache.org/licenses/LICENSE-2.0
+
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
 
 import Cocoa
 import SystemExtensions
 
 class AppDelegate: NSObject, NSApplicationDelegate, OSSystemExtensionRequestDelegate {
-    let driverID = "dev.paulober.MotorolaTetraPeiDriver"
+    let driverID = "dev.paulober.TetraPEISerialDriver"
     
     func applicationDidFinishLaunching(_ notification: Notification) {
+        let deactivationRequest = OSSystemExtensionRequest.deactivationRequest(forExtensionWithIdentifier: driverID, queue: .main)
+        OSSystemExtensionManager.shared.submitRequest(deactivationRequest)
+        
+        Swift.print("Waiting 5s for deactivation request to complete...")
+        // wait 5s
+        RunLoop.main.run(until: Date().addingTimeInterval(5))
+        Swift.print("Continuing with activation...")
+        
         let request = OSSystemExtensionRequest.activationRequest(forExtensionWithIdentifier: driverID, queue: DispatchQueue.main)
         request.delegate = self
         let extensionManager = OSSystemExtensionManager.shared
